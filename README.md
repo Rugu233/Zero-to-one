@@ -210,6 +210,24 @@
 
 ##### 
 
+##### 推荐学习资源
+
+###### 
+
+###### | 资源 | 类型 | 说明 |
+###### |------|------|------|
+###### | [developer-roadmap](https://github.com/kamranahmedse/developer-roadmap) ⭐334K+ | 🗺️ 路线图 | 可视化后端/前端/DevOps 技能树，对照规划学习路径 |
+###### | [CS-Books](https://github.com/forthespada/CS-Books) ⭐210K+ | 📚 电子书 | 计算机全方向免费电子书，从计组到 Java/Python |
+###### | [Java_Developer_Roadmap](https://github.com/MDSalmanChohan/Java_Developer_Roadmap) | ☕ 路线图 | 2025 版 Java 学习路线，含 SpringBoot + AI 集成 |
+###### | [Java-Navigation](https://github.com/94java/Java-Navigation) | ☕ 导航 | 中文 Java 全栈自学导航，基础→框架→中间件→部署 |
+###### | [vhr](https://github.com/lenve/vhr) ⭐22K+ | 🏗️ 练手项目 | SpringBoot + Vue 微人事系统，前后端分离实战 |
+###### | [eladmin](https://github.com/elunez/eladmin) ⭐16K+ | 🏗️ 练手项目 | SpringBoot + Vue 后台管理系统，RBAC 权限设计 |
+###### | [learning-Journey-AI](https://github.com/0voice/learning-Journey-AI) | 🤖 AI 路线 | 2025 AI 学习资料大全，Python → ML → DL → LLM/Agent |
+###### | [awesome-ai-aigc-chinese](https://github.com/jnMetaCode/awesome-ai-aigc-chinese) | 🤖 AI 清单 | 200+ AI/AIGC 中文资源，含 Ollama/LangChain/Comfy-UI |
+###### | [generative-ai-for-beginners](https://github.com/microsoft/generative-ai-for-beginners) ⭐75K+ | 🤖 AI 课程 | 微软官方生成式 AI 入门课，21 节课，有中文翻译 |
+
+###### 
+
 ##### 2026 年目标
 
 ##### 
