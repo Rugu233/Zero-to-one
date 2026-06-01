@@ -1,0 +1,241 @@
+# ============================================================
+# .gitignore — 防止敏感文件 & 无用文件泄露到 GitHub
+# 最后更新: 2026-06-01
+# ============================================================
+
+# ===========================================
+# 1. 🔐 密钥 & 敏感配置 — 最重点！
+# ===========================================
+# 环境变量文件（含 API Key、Token、密码等）
+.env
+.env.*
+!.env.example
+!.env.sample
+
+# SpringBoot 配置文件（如果写入了真实密钥）
+# 建议: 用 application-example.yml 提供模板，真密码放本地
+application-prod.yml
+application-prod.properties
+application-secret.yml
+application-secret.properties
+*-secret.yml
+*-secret.properties
+
+# 私钥 & 证书
+*.pem
+*.key
+*.crt
+*.p12
+*.pfx
+*.jks
+*.keystore
+*.truststore
+
+# SSH 密钥
+id_rsa
+id_rsa.pub
+id_ed25519
+id_ed25519.pub
+id_ecdsa
+id_ecdsa.pub
+
+# 各类 token / 凭证文件
+*.token
+credentials.json
+credentials.yml
+service-account.json
+google-credentials.json
+
+# ===========================================
+# 2. ☕ Java
+# ===========================================
+# Maven
+target/
+pom.xml.versionsBackup
+*.jar
+*.war
+
+# Gradle
+.gradle/
+build/
+!gradle-wrapper.jar
+
+# IntelliJ IDEA
+.idea/
+*.iml
+*.iws
+*.ipr
+out/
+
+# Eclipse
+.classpath
+.project
+.settings/
+bin/
+
+# NetBeans
+nbproject/
+nbbuild/
+dist/
+
+# VS Code (Java 项目相关)
+.vscode/settings.json
+
+# 编译产物
+*.class
+*.log
+
+# ===========================================
+# 3. 🐍 Python
+# ===========================================
+# 虚拟环境
+venv/
+.venv/
+env/
+ENV/
+pipenv/
+Pipfile.lock
+
+# 缓存
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+*.egg-info/
+dist/
+*.egg
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# PDM / Poetry / uv
+__pypackages__/
+.pdm-python
+poetry.lock
+uv.lock
+.pdm.toml
+
+# ===========================================
+# 4. 🟢 Node.js / Vue.js
+# ===========================================
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+dist/
+.nuxt/
+.output/
+.vite-inspect/
+
+# ===========================================
+# 5. 🗄️ 数据库
+# ===========================================
+# SQLite
+*.db
+*.sqlite
+*.sqlite3
+*.db-journal
+*.db-wal
+*.db-shm
+
+# 数据库备份
+*.sql.gz
+*.dump
+
+# ===========================================
+# 6. 🤖 AI / 模型 / Ollama
+# ===========================================
+# 模型文件（极大，绝对不要提交）
+*.gguf
+*.safetensors
+*.pt
+*.pth
+*.bin           # 注意：可能误伤普通 bin，请谨慎
+*.ckpt
+*.onnx
+models/
+checkpoints/
+loras/
+
+# Ollama 相关
+.ollama/
+
+# Comfy-UI
+comfyui/output/
+comfyui/input/
+comfyui/models/
+comfyui/custom_nodes/
+ComfyUI/output/
+ComfyUI/input/
+ComfyUI/models/
+ComfyUI/custom_nodes/
+
+# Hugging Face 缓存
+.cache/huggingface/
+huggingface_cache/
+
+# ===========================================
+# 7. 🖥️ 操作系统
+# ===========================================
+# Windows
+Thumbs.db
+Thumbs.db:encryptable
+Desktop.ini
+$RECYCLE.BIN/
+*.tmp
+*.temp
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100
+.Trashes
+
+# Linux
+*~
+.directory
+
+# ===========================================
+# 8. 📝 日志 & 临时文件
+# ===========================================
+*.log
+*.log.*
+logs/
+*.swp
+*.swo
+*.swn
+*.bak
+*.backup
+*.old
+*.orig
+temp/
+tmp/
+.cache/
+
+# ===========================================
+# 9. 🐳 Docker
+# ===========================================
+docker-compose.override.yml
+.dockerignore
+
+# ===========================================
+# 10. 🛠️ 其他工具
+# ===========================================
+# Gradle wrapper (保留 wrapper jar，忽略 properties)
+gradle/wrapper/gradle-wrapper.properties
+
+# ===========================================
+# 📌 项目说明
+# ===========================================
+# 本项目使用多种技术栈，请特别注意：
+#
+# 1. 所有 API Key / Token 请放 .env 文件，不要硬编码在代码里
+# 2. application.yml 中敏感信息用 ${ENV_VAR} 引用环境变量
+# 3. 提交前用 git status 检查是否有意外文件被加入
+# 4. 如果不小心提交了密钥，立即轮换密钥 + git rebase 清理历史
+#
+# 建议在 .env.example 中列出需要的环境变量名（不含真实值）
